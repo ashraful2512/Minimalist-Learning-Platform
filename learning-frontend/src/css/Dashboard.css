@@ -1,0 +1,89 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 15px;
+}
+
+/* ---------- Welcome Card ---------- */
+.welcome-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.welcome-card h2 {
+  margin: 0 0 8px 0;
+}
+
+.welcome-card p {
+  color: #666;
+}
+
+/* ---------- Stats Row ---------- */
+.stats-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.stat-card p {
+  color: #777;
+  margin-top: 5px;
+}
+
+/* ---------- Quick Access ---------- */
+.section-title {
+  margin-bottom: 15px;
+}
+
+.quick-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.quick-card {
+  flex: 1;
+  min-width: 180px;
+  background: white;
+  padding: 25px 15px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+}
+
+.quick-card img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.quick-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+.quick-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}

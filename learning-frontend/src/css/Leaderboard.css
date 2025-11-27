@@ -1,0 +1,29 @@
+.leader-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.leader-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.leader-table th,
+.leader-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.leader-table tr:last-child td {
+  border-bottom: none;
+}
+
+.leader-table th {
+  background: #f5f5f5;
+}

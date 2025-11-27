@@ -1,0 +1,142 @@
+/* NAVBAR (same as before, just confirm it's here) */
+/* Navbar container (unchanged) */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: white;
+  box-shadow: 0px 1px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo styling */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Better Login / Register styling */
+.nav-auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 1px solid #007bff;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+/* Login = outlined button */
+.login-btn {
+  background: transparent;
+  color: #007bff;
+}
+
+.login-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Register = filled button */
+.register-btn {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.register-btn:hover {
+  background: #005fcc;
+}
+
+/* Profile icon */
+.profile-avatar-small {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #ddd;
+}
+
+.profile-avatar-small:hover {
+  border-color: #007bff;
+}
+
+/* Dropdown Container */
+.profile-menu-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  width: 160px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 10px 0;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* Dropdown items */
+.dropdown-item {
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  color: #333;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.dropdown-item:hover {
+  background: #f2f2f2;
+}
+
+/* Logout styling */
+.logout {
+  color: #d9534f;
+  font-weight: bold;
+}
+
+/* Simple fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* My Learning link (logged-in page) */
+.nav-learning-link {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 15px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #007bff;
+  transition: 0.2s;
+}
+
+.nav-learning-link:hover {
+  background: #007bff;
+  color: white;
+}
